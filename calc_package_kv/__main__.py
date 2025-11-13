@@ -1,0 +1,9 @@
+from .calculator import Calculator
+
+
+def main():
+    print("I'm in main!")
+
+
+if __name__ == "__main__":
+    main()
